@@ -37,7 +37,7 @@ What didn't go well: Travis build failed on integration (potentially instruction
 How we're feeling: Excited, motivated, enjoying Xcode (and simulator).
 
 **Tomorrow**: 
-- Fix Travis
+- Fix Travis (figure out where travis file is in xcode)
 - Add README and Project cards
 - Divide work
 - Figure out technologies
