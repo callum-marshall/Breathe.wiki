@@ -14,6 +14,7 @@ As a team, our goal is to build an app (using high-quality processes) that we ca
 | 16:45         | Retrospective | 
 
 
+
 ## Week 1, Monday
 
 ### Morning
