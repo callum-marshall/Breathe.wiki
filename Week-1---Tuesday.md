@@ -3,8 +3,10 @@
 ### Morning
 
 In the morning, we started by having a stand-up at 10:00 am. During this stand-up, we set up a number of tasks to complete for today. This tasks include:
+```
 -Travis/CI - Server.app > Kiah & Yadira
 -README/CARD & User Stories for MVP > Callum & Xain
+```
 
 For Travis, we had initially set ourselves a deadline for seeing it work. Unfortunately, we didn't see it succeed. For the sake of our progress and seeing our MVP finalised by Wednesday, we have blocked this issue.
 
