@@ -6,9 +6,9 @@ In the morning, we started by having a stand-up at 10:00 am. During this stand-u
 -Travis/CI - Server.app > Kiah & Yadira
 -README/CARD & User Stories for MVP > Callum & Xain
 
-For Travis, we decided to to set ourselves a deadline for seeing it work. Unfortunately, we didn't see it succeed. For the sake of our progress and seeing our MVP finalised by Wednesday, we have blocked this issue.
+For Travis, we had initially set ourselves a deadline for seeing it work. Unfortunately, we didn't see it succeed. For the sake of our progress and seeing our MVP finalised by Wednesday, we have blocked this issue.
 
-We now have user stories on our README. Seeing this through allowed the team to go further and work on the map. We have installed mapbox. Mapbox is an open source mapping platform for custom designed maps. Their APIs and SDKs allows to integrate location into any mobile or web app.
+We now have user stories on our README. Seeing this through allowed the team to go further and work on the map. We have installed Mapbox. Mapbox is an open source mapping platform for custom designed maps. Their APIs and SDKs allows to integrate location into any mobile or web app.
 
 
 ### Afternoon
