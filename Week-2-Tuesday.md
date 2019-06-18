@@ -26,18 +26,30 @@ Things to work on:
 #### Retrospective
 
 What went well: 
+```
+Sliding menu
+Tile sets
+```
 
 
 What didn't go well: 
+```
+Time boxing
+Tile sets
+
+```
 
 
 What we could change: 
+
+Tile set time box, if if does not work in the morning, then stick to annotations.
+
 
 ---
 
 ### Tomorrow: 
 
-
+Thursday AM - Presentation discussion & coaches list
 
 **Helpful Resources**
 
