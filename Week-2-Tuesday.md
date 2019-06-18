@@ -1,7 +1,7 @@
 ## Tuesday
 
 ### Morning Stand-Up
-
+```
 We discussed the tasks we undertook the day before.
 There are some tasks to be worked on throughout today. Ideally, we would like to finish these today.
 -Finish side panel {will give options of boroughs/possibly divide by region
@@ -12,16 +12,17 @@ There are some tasks to be worked on throughout today. Ideally, we would like to
 
 Things to work on:
 -Commits and merges 
+```
 
 
 ### Afternoon
-
+```
 -Need to keep working on Slide Menu.
 -We got tilesets done. We can access data within them bit it will require more work.
 -We got current location, more testing needed for this.
 -Discussed side panel functionality> to give current location to connect to Borough data.
 -Option of giving data for current location and other possible options the user might want to see.
-
+```
 #### Retrospective
 
 What went well: 
